@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="./assets/demo.mp4"><img src="./assets/demo.webp" width="100%" alt="Fixing two words in a draft with ciw and the dot key, searching the chat, opening a thread by its hint letters, copying a code block, starting and cancelling a reply, then approving a command, all from the keyboard"></a>
+  <a href="./assets/demo.mp4"><img src="./assets/demo.webp" width="100%" alt="Fixing two words in a draft with ciw and the dot key, searching the chat, opening a thread by its hint letters, copying a code block, starting and cancelling a reply, approving a command, opening the diff from the Space menu, switching tabs, then hiding everything but the chat, all from the keyboard"></a>
 </p>
 
 ## Meet the pet
@@ -27,11 +27,11 @@ It lives in the composer and changes shape and color with the mode. The light on
 | <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pet-hints.png"><img src="./assets/pet-hints.webp" width="56" alt="Blue ghost"></picture> | **Hints** | `f` | Letters appear on everything you can click. Type them. |
 | <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pet-message.png"><img src="./assets/pet-message.webp" width="56" alt="Pink ghost with lines of text"></picture> | **Message** | `m` | Pick a whole message to copy, reply to or fork |
 | <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pet-visual.png"><img src="./assets/pet-visual.webp" width="56" alt="Amber capsule"></picture> | **Visual** | `v` or `V` | Select text or lines in a draft or a reply, to change, copy or cite |
-| <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pet-leader.png"><img src="./assets/pet-leader.webp" width="56" alt="Indigo ghost"></picture> | **Leader** | `Space` | A menu for the rest: models, terminal, diff, files. It also shows what you can do right now, like approve or cancel a reply. |
+| <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pet-leader.png"><img src="./assets/pet-leader.webp" width="56" alt="Indigo ghost"></picture> | **Leader** | `Space` | A menu for the rest, grouped by letter. It also shows what you can do right now, like approve or cancel a reply. |
 
 ## Keys
 
-Press `Space` then `?` to see them in the app. If you know Vim, most of them are what you'd guess.
+Press `Space` then `?` to see them in the app. If you know Vim or LazyVim, most of them are what you'd guess.
 
 These are the ones to learn first:
 
@@ -39,11 +39,41 @@ These are the ones to learn first:
 |---|---|
 | `Esc` / `i` | Normal mode / back to writing |
 | `f` | In the chat, click anything by typing its letters |
+| `Space` | Open the menu, then follow the letters |
 | `Ctrl+h/j/k/l` | Move between the sidebar, chat, composer and side chats |
 | `J` / `K` | In the chat, next or previous thread |
 | `Ctrl+y` / `Ctrl+x` | Approve or decline what the agent is asking |
 | `Ctrl+g` | Back to the chat in Normal from anywhere, the terminal included |
 | `Ctrl+Alt+G` | Turn all of this off, or back on |
+
+### The `Space` menu
+
+Press `Space` in Normal and the menu shows what comes next. Once you know a combination, type it without waiting. `Backspace` goes back a step.
+
+| Key | Opens |
+|---|---|
+| `Space` `/` `n` `m` `t` `p` | Commands, project search, new chat, model, terminal, preview |
+| `1`-`9` | That thread in the sidebar |
+| `f` **Find** | `f` files, `g` text in the project, `c` in this chat, `o` open in your editor |
+| `g` **Git** | `g` diff, `b` branch, `w` workspace, `l` last worktree |
+| `c` **Chat** | `n` new, `l` new local, `N` without a project, `s` settle, `p` pin, `y` copy link, `u` undo |
+| `a` **Agent** | `m` model, `e` effort, `a` mode, `h` host, `s` stop |
+| `w` **Panes** | The same keys as `Ctrl+w`, below |
+| `u` **View** | `u` usage, `t` theme, `a` light or dark, `l` focus light, `p` pet |
+
+### Panes and tabs
+
+Press `Ctrl+w`, then:
+
+| Key | Does |
+|---|---|
+| `h j k l` / `w` `W` / `p` | Go to the pane on that side, the next or previous one, or the one you came from |
+| `q` | Close this pane, or this tab in the right panel. The chat always stays open. |
+| `o` | Hide everything but the chat, or zoom the right panel. Again brings it back. |
+| `v` `s` `b` `d` | Show or hide the right panel, terminal, sidebar and details |
+| `t` `T` / `n` / `u` | Next or previous tab, new tab, reopen what you closed |
+
+`gt`, `gT` and `3gt` switch tabs too. You land on the tab itself; `i` starts typing in it. In a terminal, `Ctrl+w` still deletes a word, so press `Ctrl+g` first.
 
 ### Edit a draft
 
