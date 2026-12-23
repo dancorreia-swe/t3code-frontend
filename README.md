@@ -47,6 +47,11 @@ Press `?` in Normal mode to see them all. These are the ones to learn first:
 
 Not into the pet or the light? Open **Settings → Keybindings → Keyboard mode** and turn off either one. The Vim keys keep working, and the composer still shows the name of the mode.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/keyboard-mode-dark.png">
+  <img src="./assets/keyboard-mode-light.png" width="100%" alt="The Keyboard mode settings, with a switch each for Vim keys, Mode pet and Focus light">
+</picture>
+
 ## Also in here
 
 - **Usage rings** in the chat header, with session and weekly usage for each account
