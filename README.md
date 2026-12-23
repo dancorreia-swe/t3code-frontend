@@ -43,6 +43,10 @@ Press `?` in Normal mode to see them all. These are the ones to learn first:
 | `Ctrl+g` | Back to Normal from anywhere, the terminal included |
 | `Ctrl+Alt+G` | Turn all of this off, or back on |
 
+## Make it quieter
+
+Not into the pet or the light? Open **Settings → Keybindings → Keyboard mode** and turn off either one. The Vim keys keep working, and the composer still shows the name of the mode.
+
 ## Also in here
 
 - **Usage rings** in the chat header, with session and weekly usage for each account
@@ -51,7 +55,7 @@ Press `?` in Normal mode to see them all. These are the ones to learn first:
 
 ## Install
 
-Built for T3 Code **0.1.18-nightly.20261223.6652**. Check yours in **About T3 Code**; other versions may not work.
+Built for T3 Code **0.1.18-nightly.20261223.6656**. Check yours in **About T3 Code**; other versions may not work.
 
 1. Download the zip from the [latest release](https://github.com/dancorreia-swe/t3code-frontend/releases/latest) and unzip it somewhere permanent.
 2. In the desktop app, open **View → Use Custom Frontend…**
