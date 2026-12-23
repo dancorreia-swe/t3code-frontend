@@ -1,17 +1,53 @@
-# My T3 Code frontend
+<h1 align="center">T3 Code, but <code>:wq</code></h1>
 
-My custom frontend for the T3 Code desktop app. It changes only the interface, so your threads, settings and agents stay as they are.
+<p align="center">
+  My frontend for the <a href="https://github.com/pingdotgg/t3code">T3 Code</a> desktop app.<br>
+  Vim keys, click hints, and a small plush that knows which mode you're in.
+</p>
 
-## What's different
+<p align="center">
+  <a href="https://github.com/dancorreia-swe/t3code-frontend/releases/latest"><b>Download</b></a> ·
+  <a href="#install">Install</a> ·
+  <a href="#keys">Keys</a> ·
+  <a href="./assets/demo.mp4">Video in full quality</a>
+</p>
 
-- **Keyboard mode**, somewhere between Vim, Homerow and Zellij. `Esc` for Normal, `i` to write, `f` to click anything, `v` to select text, `m` to pick a message, `space` for a leader menu, `?` for every key.
-- **Panes:** `Ctrl+h/j/k/l` moves between the sidebar, chat, composer, terminal and side chats, and a light marks the focused one.
-- **Mode pet:** a small plush in the composer that changes shape and color with the mode.
-- **Usage rings** in the chat header, with session and weekly usage per account.
-- **Model picker** that keeps the models and effort slider together.
-- **Compact composer** on new chats.
+<p align="center">
+  <a href="./assets/demo.mp4"><img src="./assets/demo.webp" width="100%" alt="Typing a message, pressing Escape for Normal mode, moving between panes, opening a thread by its hint letters, copying a message, selecting lines, then opening the model picker, all from the keyboard"></a>
+</p>
 
-Keyboard mode is on by default. `Ctrl+Alt+G` turns it off and on.
+## Meet the pet
+
+It lives in the composer and changes shape and color with the mode. The light on the focused pane follows the same mode.
+
+| | Mode | Get there | What it's for |
+|:-:|---|---|---|
+| <img src="./assets/pet-insert.png" width="42" alt="Green blob"> | **Insert** | `i` | Writing, like any other text box |
+| <img src="./assets/pet-normal.png" width="42" alt="Violet ghost"> | **Normal** | `Esc` | Every key is a shortcut |
+| <img src="./assets/pet-hints.png" width="42" alt="Blue ghost"> | **Hints** | `f` | Letters appear on everything you can click. Type them. |
+| <img src="./assets/pet-message.png" width="42" alt="Pink ghost with lines of text"> | **Message** | `m` | Pick a whole message to copy, reply to or fork |
+| <img src="./assets/pet-visual.png" width="42" alt="Amber capsule"> | **Visual** | `v` or `V` | Select text or lines to copy, cite or ask about in a side chat |
+| <img src="./assets/pet-leader.png" width="42" alt="Indigo ghost"> | **Leader** | `Space` | A menu for the rest: models, terminal, diff, files |
+
+## Keys
+
+Press `?` in Normal mode to see them all. These are the ones to learn first:
+
+| Key | Does |
+|---|---|
+| `Ctrl+h/j/k/l` | Move between the sidebar, chat, composer and side chats |
+| `J` / `K` | Next or previous thread |
+| `j` `k` `d` `u` `gg` `G` | Scroll |
+| `y` | Copy a block |
+| `/` | Find in the chat |
+| `Ctrl+g` | Back to Normal from anywhere, the terminal included |
+| `Ctrl+Alt+G` | Turn all of this off, or back on |
+
+## Also in here
+
+- **Usage rings** in the chat header, with session and weekly usage for each account
+- **A model picker** that keeps models and effort together
+- **A compact composer** on new chats
 
 ## Install
 
@@ -21,10 +57,13 @@ Built for T3 Code **0.1.18-nightly.20261223.6652**. Check yours in **About T3 Co
 2. In the desktop app, open **View → Use Custom Frontend…**
 3. Paste the path of the unzipped folder and choose **Trust and Use**.
 
-**View → Restore Bundled Frontend** takes you back. The build does not update itself when T3 Code does.
+Changed your mind? **View → Restore Bundled Frontend** takes you back.
 
-A custom frontend can do anything the app can, so only use ones you trust.
+> [!NOTE]
+> It changes only the interface. Your threads, settings and agents stay as they are. The build doesn't update itself when T3 Code does, and a custom frontend can do anything the app can, so only use ones you trust.
 
 ## Credits
 
-An unofficial build of [T3 Code](https://github.com/pingdotgg/t3code) (MIT). The pet is [Bloub](https://github.com/NorbertBodziony/bloub) by Norbert Bodziony, modified here; the original flat bot is by [Jérémy Perret](https://github.com/jeremy-prt/bloub). The plush code and art are licensed under PolyForm Noncommercial 1.0.0, so **this build is for noncommercial use only**. All licenses are in the zip's `licenses` folder.
+An unofficial build of [T3 Code](https://github.com/pingdotgg/t3code) (MIT). The pet is [Bloub](https://github.com/NorbertBodziony/bloub) by Norbert Bodziony, modified here. The original flat bot is by [Jérémy Perret](https://github.com/jeremy-prt/bloub).
+
+The plush code and art are under PolyForm Noncommercial 1.0.0, so **this build is for noncommercial use only**. All licenses are in the zip's `licenses` folder.
