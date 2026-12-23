@@ -22,12 +22,12 @@ It lives in the composer and changes shape and color with the mode. The light on
 
 | | Mode | Get there | What it's for |
 |:-:|---|---|---|
-| <img src="./assets/pet-insert.png" width="42" alt="Green blob"> | **Insert** | `i` | Writing, like any other text box |
-| <img src="./assets/pet-normal.png" width="42" alt="Violet ghost"> | **Normal** | `Esc` | Every key is a shortcut |
-| <img src="./assets/pet-hints.png" width="42" alt="Blue ghost"> | **Hints** | `f` | Letters appear on everything you can click. Type them. |
-| <img src="./assets/pet-message.png" width="42" alt="Pink ghost with lines of text"> | **Message** | `m` | Pick a whole message to copy, reply to or fork |
-| <img src="./assets/pet-visual.png" width="42" alt="Amber capsule"> | **Visual** | `v` or `V` | Select text or lines to copy, cite or ask about in a side chat |
-| <img src="./assets/pet-leader.png" width="42" alt="Indigo ghost"> | **Leader** | `Space` | A menu for the rest: models, terminal, diff, files |
+| <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pet-insert.png"><img src="./assets/pet-insert.webp" width="56" alt="Green blob"></picture> | **Insert** | `i` | Writing, like any other text box |
+| <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pet-normal.png"><img src="./assets/pet-normal.webp" width="56" alt="Violet ghost"></picture> | **Normal** | `Esc` | Every key is a shortcut |
+| <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pet-hints.png"><img src="./assets/pet-hints.webp" width="56" alt="Blue ghost"></picture> | **Hints** | `f` | Letters appear on everything you can click. Type them. |
+| <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pet-message.png"><img src="./assets/pet-message.webp" width="56" alt="Pink ghost with lines of text"></picture> | **Message** | `m` | Pick a whole message to copy, reply to or fork |
+| <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pet-visual.png"><img src="./assets/pet-visual.webp" width="56" alt="Amber capsule"></picture> | **Visual** | `v` or `V` | Select text or lines to copy, cite or ask about in a side chat |
+| <picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/pet-leader.png"><img src="./assets/pet-leader.webp" width="56" alt="Indigo ghost"></picture> | **Leader** | `Space` | A menu for the rest: models, terminal, diff, files |
 
 ## Keys
 
