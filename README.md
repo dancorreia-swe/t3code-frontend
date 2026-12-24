@@ -94,7 +94,8 @@ Press `Esc` or `kj` while writing. With an empty draft, `Esc` goes straight to t
 |---|---|
 | `j` `k` `d` `u` `gg` `G` | Scroll |
 | `/` `?` `n` `N` `*` `#` | Search, as in Vim. `n` always goes forward. `:noh` clears it. |
-| `]t` `]m` `]c` `]e` | Next turn, message, code block, or approval and alert. `[` goes back. |
+| `}` / `{` | Next or previous turn, with counts like `3}`. `]t` and `[t` do the same. |
+| `]m` `]c` `]e` | Next message, code block, or approval and alert. `[` goes back. |
 | `yic` / `y` | Copy a code block / pick any block to copy |
 | `m`, then `y` `r` `b` `e` | Pick a message, then copy it, reply, fork, or edit from there |
 | `v`, then `iw` `is` `ip` `ic` `im` | Select a word, sentence, paragraph, code block or message. `gv` brings the last selection back. |
@@ -103,12 +104,16 @@ Press `Esc` or `kj` while writing. With an empty draft, `Esc` goes straight to t
 
 With text selected in a reply, `y` copies it, `c` cites it and `s` asks about it in a side chat.
 
-### Diffs and the sidebar
+### Diffs, pull requests and the sidebar
 
 | Where | Key | Does |
 |---|---|---|
 | **Diff** | `]f` / `]c` | Next file or change. `[` goes back. |
 | **Diff** | `za` `zM` `zR` | Fold files |
+| **Pull request** | `h` / `l` | Previous or next tab: Summary, Guide, Timeline, Code |
+| **Pull request** | `]m` / `]c` | Next comment or code block. `[` goes back. |
+| **Pull request** | `j` / `k` | In the Guide, next or previous stop |
+| **Linked Items** | `j` `k` `gg` `G` `o` | Move through the list and open one |
 | **Sidebar** | `j` `k` `gg` `G` `o` | Move through threads and open one |
 | **Sidebar** | `/` | Search threads |
 | **Sidebar** | `r` `x` `n` | Rename, settle, or start a new thread |
@@ -130,7 +135,7 @@ Open **Settings → Keybindings → Keyboard mode** to turn off the pet, the lig
 
 ## Install
 
-Built for T3 Code **0.1.18-nightly.20261223.6670**. Check yours in **About T3 Code**; other versions may not work.
+Built for T3 Code **0.1.18-nightly.20261223.6701**. Check yours in **About T3 Code**; other versions may not work.
 
 1. Download the zip from the [latest release](https://github.com/dancorreia-swe/t3code-frontend/releases/latest) and unzip it somewhere permanent.
 2. In the desktop app, open **View → Use Custom Frontend…**
